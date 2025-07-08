@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* إعدادات الطباعة */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
+  #certificate {
+    transform: none !important;
+    width: 297mm !important;
+    height: 210mm !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    font-size: 18px !important;
+    padding: 40px !important;
+  }
+  
+  #certificate h1 {
+    font-size: 36px !important;
+  }
+  
+  #certificate img {
+    width: 320px !important;
+    height: 120px !important;
+  }
+  
+  #certificate .text-lg {
+    font-size: 24px !important;
+  }
+  
+  #certificate .w-28 {
+    width: 160px !important;
+  }
+}
