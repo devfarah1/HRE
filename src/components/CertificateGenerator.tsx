@@ -597,7 +597,7 @@ const CertificateGenerator: React.FC = () => {
                     <p><strong>قد أتم بنجاح الدورة التدريبية:</strong></p>
                     <p className="text-xl text-red-600 font-bold my-2">{certificateData.courseName}</p>
                     <p><strong>خلال الفترة من</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.startDate)} إلى {formatDate(certificateData.endDate)}</span></p>
-                    <p><strong>بإجمالي ساعات تدريبية:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> ساعة</p>
+                    <p><strong>بإجمالي ساعات تدريبية:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> ساعة تدربيه</p>
                     <p><strong>المعدل:</strong> <span className="text-red-600 font-bold">{certificateData.gpa}</span></p>
                     <p><strong>وبتقدير:</strong> <span className="text-red-600 font-bold">{certificateData.grade}</span></p>
                     <p><strong>تم إصدار هذه الشهادة بتاريخ:</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.issueDate)}</span></p>
@@ -616,7 +616,7 @@ const CertificateGenerator: React.FC = () => {
                     <p><strong>Has successfully completed the training course:</strong></p>
                     <p className="text-xl text-red-600 font-bold my-2">{certificateData.courseNameEn}</p>
                     <p><strong>During the period from</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.startDate)} to {formatDate(certificateData.endDate)}</span></p>
-                    <p><strong>Total training hours:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> hours</p>
+                    <p><strong>Total training hours:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> hours traning </p>
                     <p><strong>GPA:</strong> <span className="text-red-600 font-bold">{certificateData.gpaEn}</span></p>
                     <p><strong>With the Grade of:</strong> <span className="text-red-600 font-bold">{getGradeTextEn(certificateData.grade)}</span></p>
                     <p><strong>This certificate is issued on:</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.issueDate)}</span></p>
