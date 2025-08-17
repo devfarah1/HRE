@@ -590,7 +590,7 @@ const CertificateGenerator: React.FC = () => {
                 <div className="flex h-56 gap-8 relative z-30">
                   {/* القسم العربي */}
                   <div className="flex-1 text-right" style={{fontSize: '16px', lineHeight: '1.6'}}>
-                    <p><strong>يشهد مانستر للتدريب</strong></p>
+                    <p><strong> المهني يشهد مركز مانستر للتدريب</strong></p>
                     <p><strong>المتدرب/ة:</strong> <span className="text-red-600 font-bold">{certificateData.traineeName}</span></p>
                     <p><strong>حامل/ة الهوية رقم:</strong> <span className="text-red-600 font-bold">{certificateData.idNumber}</span></p>
                     <p><strong>تاريخ ومكان الولادة:</strong> <span className="text-red-600 font-bold">{certificateData.birthPlace}، {formatDateArabic(certificateData.birthDate)}</span></p>
@@ -609,7 +609,7 @@ const CertificateGenerator: React.FC = () => {
 
                   {/* القسم الإنجليزي */}
                   <div className="flex-1 text-left" style={{fontSize: '16px', lineHeight: '1.6'}}>
-                    <p><strong>The Münster Training Center certifies that</strong></p>
+                    <p><strong>>Munster Center for Vocational and Technical Training certifies that</strong></p>
                     <p><strong>The Trainee:</strong> <span className="text-red-600 font-bold">{certificateData.traineeNameEn}</span></p>
                     <p><strong>Holder of ID No:</strong> <span className="text-red-600 font-bold">{certificateData.idNumber}</span></p>
                     <p><strong>Born on:</strong> <span className="text-red-600 font-bold">{certificateData.birthPlaceEn}, {formatDate(certificateData.birthDate)}</span></p>
