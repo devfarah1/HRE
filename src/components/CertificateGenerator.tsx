@@ -609,7 +609,7 @@ const CertificateGenerator: React.FC = () => {
 
                   {/* القسم الإنجليزي */}
                   <div className="flex-1 text-left" style={{fontSize: '16px', lineHeight: '1.6'}}>
-                    <p><strong>>Munster Center for Vocational and Technical Training certifies that</strong></p>
+                    <p><strong>Munster Center for Vocational and Technical Training certifies that</strong></p>
                     <p><strong>The Trainee:</strong> <span className="text-red-600 font-bold">{certificateData.traineeNameEn}</span></p>
                     <p><strong>Holder of ID No:</strong> <span className="text-red-600 font-bold">{certificateData.idNumber}</span></p>
                     <p><strong>Born on:</strong> <span className="text-red-600 font-bold">{certificateData.birthPlaceEn}, {formatDate(certificateData.birthDate)}</span></p>
