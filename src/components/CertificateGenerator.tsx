@@ -590,14 +590,14 @@ const CertificateGenerator: React.FC = () => {
                 <div className="flex h-56 gap-8 relative z-30">
                   {/* القسم العربي */}
                   <div className="flex-1 text-right" style={{fontSize: '16px', lineHeight: '1.6'}}>
-                    <p><strong> يشهد مركز مانستر للتدريب المهني</strong></p>
+                    <p><strong>   يشهد مركز مانستر للتدريب المهني أن</strong></p>
                     <p><strong>المتدرب/ة:</strong> <span className="text-red-600 font-bold">{certificateData.traineeName}</span></p>
                     <p><strong>حامل/ة الهوية رقم:</strong> <span className="text-red-600 font-bold">{certificateData.idNumber}</span></p>
                     <p><strong>تاريخ ومكان الولادة:</strong> <span className="text-red-600 font-bold">{certificateData.birthPlace}، {formatDateArabic(certificateData.birthDate)}</span></p>
                     <p><strong>قد أتم بنجاح الدورة التدريبية:</strong></p>
                     <p className="text-xl text-red-600 font-bold my-2">{certificateData.courseName}</p>
                     <p><strong>خلال الفترة من</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.startDate)} إلى {formatDate(certificateData.endDate)}</span></p>
-                    <p><strong>بإجمالي ساعات تدريبية:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> ساعة تدربيه</p>
+                    <p><strong>بإجمالي ساعات تدريبية:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> ساعه تدريبيه</p>
                     <p><strong>المعدل:</strong> <span className="text-red-600 font-bold">{certificateData.gpa}</span></p>
                     <p><strong>وبتقدير:</strong> <span className="text-red-600 font-bold">{certificateData.grade}</span></p>
                     <p><strong>تم إصدار هذه الشهادة بتاريخ:</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.issueDate)}</span></p>
@@ -609,14 +609,14 @@ const CertificateGenerator: React.FC = () => {
 
                   {/* القسم الإنجليزي */}
                   <div className="flex-1 text-left" style={{fontSize: '16px', lineHeight: '1.6'}}>
-                    <p><strong>Munster Center for Vocational and Technical Training certifies that</strong></p>
+                    <p><strong>Munster Center for Vocational Training certifies that</strong></p>
                     <p><strong>The Trainee:</strong> <span className="text-red-600 font-bold">{certificateData.traineeNameEn}</span></p>
                     <p><strong>Holder of ID No:</strong> <span className="text-red-600 font-bold">{certificateData.idNumber}</span></p>
                     <p><strong>Born on:</strong> <span className="text-red-600 font-bold">{certificateData.birthPlaceEn}, {formatDate(certificateData.birthDate)}</span></p>
                     <p><strong>Has successfully completed the training course:</strong></p>
                     <p className="text-xl text-red-600 font-bold my-2">{certificateData.courseNameEn}</p>
                     <p><strong>During the period from</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.startDate)} to {formatDate(certificateData.endDate)}</span></p>
-                    <p><strong>Total training hours:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span> hours traning </p>
+                    <p><strong>Total training hours:</strong> <span className="text-red-600 font-bold">{certificateData.trainingHours}</span>  training hours </p>
                     <p><strong>GPA:</strong> <span className="text-red-600 font-bold">{certificateData.gpaEn}</span></p>
                     <p><strong>With the Grade of:</strong> <span className="text-red-600 font-bold">{getGradeTextEn(certificateData.grade)}</span></p>
                     <p><strong>This certificate is issued on:</strong> <span className="text-red-600 font-bold">{formatDate(certificateData.issueDate)}</span></p>
